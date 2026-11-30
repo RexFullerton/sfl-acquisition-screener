@@ -1,6 +1,6 @@
 # South Florida Acquisition Screener
 
-Finding off-market sellers was the hardest part of the residential wholesale work I did in Maryland, DC and Virginia. Most of the deals came from referrals and cold outreach. Since I go to school in Miami, I wanted to know two things: could public records do that search instead, and would the approach carry over to a different market? So I built a screening tool for Miami-Dade single-family homes from Florida Department of Revenue (DOR) tax-roll records, then back-tested it against what actually happened to those homes, using only information that existed at each point in time.
+Finding off-market sellers was the hardest part of the wholesale work I did with Chesapeake House Hunters in Maryland, DC and Virginia. Most of our deals came from referrals and cold outreach. Since I go to school in Miami, I wanted to know two things: could public records do that search instead, and would the approach carry over to a different market? So I built a screening tool for Miami-Dade single-family homes from Florida Department of Revenue (DOR) tax-roll records, then back-tested it against what actually happened to those homes, using only information that existed at each point in time.
 
 The valuation held up. The seller signals didn't. My comp-based valuation lands within about 10% median error of actual 2018-2020 sale prices. Ranking homes by the gap between that estimate and assessed value picks out homes that later sold well below the estimate, though part of that is the model grading itself (explained below), and the ranking says nothing about whether a home will sell. Absentee ownership predicted nothing I could use. Homes with no recorded sale since 2015 were 31-48% *less* likely to sell, the opposite of the long-tenure idea. I also found a look-ahead leak in my own valuation engine that had been making it look more accurate than it was.
 
@@ -107,7 +107,7 @@ The equity proxy only exists for homes with a qualified sale since 2015 (10-17% 
 
 ## What I'd do next
 
-The question I started with, whether an owner would take an off-market offer, needs outcome data this project doesn't have: offers made and accepted. The next honest test is to pull a small, recent list from the default ranking, work it with direct outreach, and track response and conversion rates. On the data side, Miami-Dade's tax-delinquency list and probate filings are the two public signals I'd add first.
+The question I started with, whether an owner would take an off-market offer, needs outcome data this project doesn't have: offers made and accepted. The next honest test is to pull a small, recent list from the default ranking, work it the way we worked leads at Chesapeake, and track response and conversion rates. On the data side, Miami-Dade's tax-delinquency list and probate filings are the two public signals I'd add first.
 
 ## Limitations
 
